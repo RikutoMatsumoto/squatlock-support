@@ -1,0 +1,9 @@
+:root { color-scheme: light; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif;
+       max-width: 680px; margin: 0 auto; padding: 24px; line-height: 1.8;
+       background: #FFF6F3; color: #2E2428; }
+h1 { color: #E8506E; font-size: 1.5em; }
+h2 { color: #E8506E; font-size: 1.1em; margin-top: 2em; }
+a { color: #D9435F; }
+.muted { color: #74656B; font-size: .9em; }
+nav a { margin-right: 1em; }
